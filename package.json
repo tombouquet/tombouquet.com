@@ -24,7 +24,7 @@
     "@commitlint/cli": "21.2.4",
     "@tailwindcss/vite": "4.3.4",
     "@testing-library/dom": "10.4.2",
-    "@testing-library/jest-dom": "7.0.1",
+    "@testing-library/jest-dom": "8.0.0",
     "@testing-library/react": "16.3.3",
     "@tombouquet/commitlint-config": "0.2.0",
     "@tombouquet/format-codemod": "0.2.0",
